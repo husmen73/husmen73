@@ -1,6 +1,6 @@
 ### Hi, I'm Hüseyin İnan 👋
 
-**Full-Stack Software Engineer & Technical Architect at [Dijitaladam](https://www.dijitaladam.com)** · Building production web, mobile, and infrastructure systems since **2010**.
+**Full-Stack Software Engineer & Technical Architect at [@Dijitaladam](https://github.com/Dijitaladam)** · Building production web, mobile, and infrastructure systems since **2010**.
 
 > **Note on activity:** Most of my day-to-day commercial and product engineering happens on our private self-hosted GitLab server (`team.dijitaladam.com`). My GitHub contribution graph mirrors verified, anonymized commit timestamps from our internal repositories — keeping client code private while accurately reflecting engineering activity.
 
@@ -48,4 +48,5 @@
 ### Connect
 
 [![Website](https://img.shields.io/badge/dijitaladam.com-0d1117?style=flat-square&logo=googlechrome&logoColor=white)](https://www.dijitaladam.com)
+[![Organization](https://img.shields.io/badge/@Dijitaladam-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Dijitaladam)
 [![GitHub](https://img.shields.io/badge/@husmen73-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/husmen73)
